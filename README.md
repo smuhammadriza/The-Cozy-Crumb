@@ -35,11 +35,10 @@ visitors to submit contact messages through a form.
 - Responsive layout
 
 ## Developed By
-
-Group 12
-Sayed Muhammad riza 
-M Daim khalid 
-Abdullah 
-M Ahsan 
+Group 12 
+Sayed Muhammad Riza 
+Muhammad Daim khalid 
+Abdullah bin Abbas
+Muhammad Ahsan 
 
 Air University Islamabad
